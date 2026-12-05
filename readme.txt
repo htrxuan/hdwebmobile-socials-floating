@@ -1,7 +1,7 @@
 === HDWebmobile Socials Floating ===
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
-Tags: social, floating, social icons, business hours, office hours
+Tags: social icons, floating buttons, chat buttons, business hours, office hours
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -9,7 +9,7 @@ Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-The only floating social bar that knows when you are open. Set your business hours to dim or hide your chat buttons when you're offline.
+The floating social bar that knows when you are open. Set your business hours to dim or hide your chat buttons when you are offline.
 
 == Description ==
 
