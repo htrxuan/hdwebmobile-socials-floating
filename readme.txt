@@ -5,7 +5,7 @@ Tags: social icons, floating buttons, chat buttons, business hours, office hours
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ On the settings page, simply drag and drop the `☰` handle next to any social n
 2. The expanded floating bar on the frontend — active icons at full color, direct-contact icons dimmed outside business hours.
 
 == Changelog ==
+
+= 1.1.4 =
+* The settings page now lists other plugins by the same author.
 
 = 1.1.3 =
 * Confirmed compatibility with WordPress 7.1.

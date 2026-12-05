@@ -4,7 +4,7 @@
  * Plugin Name: HDWebmobile Socials Floating
  * Plugin URI:  https://hdwebmobile.com/plugins/hdwebmobile-socials-floating/
  * Description: A premium, beautifully animated floating social media icon bar for WordPress.
- * Version:     1.1.3
+ * Version:     1.1.4
  * Author:      htrxuan - Han Tran
  * Author URI:  https://hdwebmobile.com/
  * License:     GPLv2 or later
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define constants.
-define('HDSOCIALS_VERSION', '1.1.3');
+define('HDSOCIALS_VERSION', '1.1.4');
 define('HDSOCIALS_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('HDSOCIALS_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('HDSOCIALS_PLUGIN_FILE', __FILE__);
